@@ -122,7 +122,7 @@ class DCVersion(DCVersionI):
                 elif k == 'data'   :
                     d = v[()] #v.value - depricated
                     if str(d.dtype)[:2] == '|S':
-                        d=d.tostring() # .split('\n')
+                        d=d.tobytes() # .split('\n')
                         #print 'XXX: d, type(d): %s'%d, type(d)
                     self.add_data(d)
 
